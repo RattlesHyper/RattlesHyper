@@ -1,7 +1,7 @@
-</details>
+<!-- </details>
 <p align='center'><a href="#"><img height=auto width=auto src="https://discord.c99.nl/widget/theme-4/1141097452741591140.png" height="1000px"/></a></p>
 
-<br/>
+<br/> -->
 
 <p align="center">
     <a>
